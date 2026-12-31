@@ -36,7 +36,7 @@ partial class PlayerMovement
       // Works the same as the Run but only in the y-axis
       // This seems to work fine, buit maybe you'll find
       // a better way to implement a slide into this system
-      float speedDif = Data.slideSpeed - RB.velocity.y;  
+      float speedDif = Data.slideSpeed - RB.linearVelocity.y;  
       float movement = speedDif * Data.slideAccel;
 
       // Clamp the movement here to prevent any over corrections
@@ -63,9 +63,9 @@ partial class PlayerMovement
   private void Slide(){
     // Remove the remaining upwards.
     // Impulse to prevent upwards sliding
-    if(RB.velocity.y > 0)
+    if(RB.linearVelocity.y > 0)
       RB.AddForce(
-        -RB.velocity.y * Vector2.up,
+        -RB.linearVelocity.y * Vector2.up,
         ForceMode2D.Impulse
       );
 

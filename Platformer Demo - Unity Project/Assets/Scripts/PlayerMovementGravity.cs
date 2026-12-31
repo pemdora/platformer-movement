@@ -5,13 +5,13 @@ partial class PlayerMovement
 {
   private bool HoldingDown{
     get{
-      return RB.velocity.y < 0 && _moveInput.y < 0;
+      return RB.linearVelocity.y < 0 && _moveInput.y < 0;
     }
   }
 
   private bool IsFalling{
     get{
-      return RB.velocity.y < 0;
+      return RB.linearVelocity.y < 0;
     }
   }
 
@@ -110,9 +110,9 @@ partial class PlayerMovement
   private void CapVelocity(float maxSpeed){
     // Cap maximum fall speed, so when falling over large distances
     // we don't accelerate to insanely high speeds
-    RB.velocity = new Vector2(
-      RB.velocity.x,
-      Mathf.Max(RB.velocity.y, -maxSpeed)
+    RB.linearVelocity = new Vector2(
+      RB.linearVelocity.x,
+      Mathf.Max(RB.linearVelocity.y, -maxSpeed)
     );
   }
 }

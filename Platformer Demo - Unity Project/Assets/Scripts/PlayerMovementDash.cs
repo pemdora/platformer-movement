@@ -77,7 +77,7 @@ partial class PlayerMovement
     // Keep the player's velocity at the dash speed during
     // the "attack" phase (in celeste the first 0.15s)
     while(DuringDashAttack){
-      RB.velocity = dir.normalized * Data.dashSpeed;
+      RB.linearVelocity = dir.normalized * Data.dashSpeed;
 
       // Pauses the loop until the next frame, creating
       // something of a Update loop. This is a cleaner implementation
@@ -93,7 +93,7 @@ partial class PlayerMovement
     // to the player but still limit run acceleration
     // (see Update() and Run())
     SetGravityScale(Data.gravityScale);
-    RB.velocity = Data.dashEndSpeed * dir.normalized;
+    RB.linearVelocity = Data.dashEndSpeed * dir.normalized;
 
     while(DuringDashEnd){
       yield return null;

@@ -11,7 +11,7 @@ partial class PlayerMovement
 
   private bool HasJumpApexVelocity{
     get{
-      return Mathf.Abs(RB.velocity.y) < Data.jumpHangTimeThreshold;
+      return Mathf.Abs(RB.linearVelocity.y) < Data.jumpHangTimeThreshold;
     }
   }
 
@@ -77,7 +77,7 @@ partial class PlayerMovement
   ///
 
   void UpdateJumpChecks(){
-    if(IsJumping && RB.velocity.y < 0){
+    if(IsJumping && RB.linearVelocity.y < 0){
       IsJumping = false;
       _isJumpFalling = true;
     }
@@ -133,8 +133,8 @@ partial class PlayerMovement
     // (setting the player's Y velocity to 0 beforehand will likely
     //  work the same, but I find this more elegant :D)
     float force = Data.jumpForce;
-    if (RB.velocity.y < 0)
-      force -= RB.velocity.y;
+    if (RB.linearVelocity.y < 0)
+      force -= RB.linearVelocity.y;
 
     RB.AddForce(Vector2.up * force, ForceMode2D.Impulse);
   }
@@ -152,15 +152,15 @@ partial class PlayerMovement
     );
     force.x *= dir;
 
-    if(Mathf.Sign(RB.velocity.x) != Mathf.Sign(force.x))
-      force.x -= RB.velocity.x;
+    if(Mathf.Sign(RB.linearVelocity.x) != Mathf.Sign(force.x))
+      force.x -= RB.linearVelocity.x;
 
     // Checks whether player is falling, if so we subtract
     // the velocity.y (counteracting force of gravity).
     // This ensures the player always reaches our desired
     // jump force or greater
-    if(RB.velocity.y < 0)
-      force.y -= RB.velocity.y;
+    if(RB.linearVelocity.y < 0)
+      force.y -= RB.linearVelocity.y;
 
     // Unlike in the run we want to use the Impulse mode.
     // The default mode will apply are force instantly

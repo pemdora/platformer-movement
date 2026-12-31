@@ -9,7 +9,7 @@ partial class PlayerMovement
 
     // Smooth changes to are direction and speed
     targetSpeed = Mathf.Lerp(
-      RB.velocity.x, targetSpeed, lerpAmount
+      RB.linearVelocity.x, targetSpeed, lerpAmount
     );
 
     return targetSpeed;
@@ -30,8 +30,8 @@ partial class PlayerMovement
   private bool ShouldConserveMomentum(float targetSpeed){
     // We won't slow the player down if they are moving in their
     // desired direction but at a greater speed than their maxSpeed
-    bool xFaster = Mathf.Abs(RB.velocity.x) > Mathf.Abs(targetSpeed);
-    bool xSameDir = Mathf.Sign(RB.velocity.x) == Mathf.Sign(targetSpeed);
+    bool xFaster = Mathf.Abs(RB.linearVelocity.x) > Mathf.Abs(targetSpeed);
+    bool xSameDir = Mathf.Sign(RB.linearVelocity.x) == Mathf.Sign(targetSpeed);
     bool isMoving = Mathf.Abs(targetSpeed) > 0.01f;
 
     return Data.doConserveMomentum &&
@@ -74,7 +74,7 @@ partial class PlayerMovement
     ///
 
     // Calculate difference between current velocity and desired velocity
-    float speedDif = targetSpeed - RB.velocity.x;
+    float speedDif = targetSpeed - RB.linearVelocity.x;
 
     // Calculate force along x-axis to apply to thr player
     float movement = speedDif * accelRate;

@@ -12,6 +12,12 @@ public class DemoManager : MonoBehaviour
 
     [SerializeField] private TextMeshProUGUI nameText;
 
+    [Header("Blind Test")]
+    [SerializeField] private bool hideNames = true;
+    [SerializeField] private string[] playerCharacterStyle = { "Pénible", "Celeste", "Hollow Knight", "Super Meat Boy" };
+    [SerializeField] private string revealWord = "reveal"; // text to type to reveal character style
+    private string _typedKeys = "";
+
     private int _currentPlayerTypeIndex;
     private int _currentTilemapIndex;
     private Color _currentForegroundColor;
@@ -48,18 +54,16 @@ public class DemoManager : MonoBehaviour
         _player.Data = playerTypes[index];
         _currentPlayerTypeIndex = index;
 
-        switch(index)
-        {
-            case 0:
-                nameText.text = "Celeste";
-                break;
-            case 1:
-                nameText.text = "Hollow Knight";
-                break;
-            case 2:
-                nameText.text = "Super Meat Boy";
-                break;
-        }
+        UpdateNameText();
+    }
+
+    private void UpdateNameText()
+    {
+        //Show a letter instead of the name during the blind test.
+        if(hideNames)
+            nameText.text = "Perso " + (char)('A' + _currentPlayerTypeIndex);
+        else
+            nameText.text = playerCharacterStyle[_currentPlayerTypeIndex];
     }
 
     public void SwitchLevel(int index)
@@ -68,7 +72,6 @@ public class DemoManager : MonoBehaviour
         levels[_currentTilemapIndex].gameObject.SetActive(false);
         levels[index].gameObject.SetActive(true);
         levels[index].color = _currentForegroundColor;
-        levels[_currentTilemapIndex] = levels[index];
 
         _player.transform.position = spawnPoint.position;
 
@@ -90,6 +93,15 @@ public class DemoManager : MonoBehaviour
             //Switch to next level. Uses "?" to indicate that if the expression in the brackets before is true
             //then 0 will be passed throuh else it will increse by 1.
             SwitchPlayerType((_currentPlayerTypeIndex == playerTypes.Length - 1) ? 0 : _currentPlayerTypeIndex + 1);
+        }
+
+        //Typing the reveal word shows or hides the names.
+        _typedKeys += Input.inputString.ToLower();
+        if(revealWord != "" && _typedKeys.EndsWith(revealWord))
+        {
+            _typedKeys = "";
+            hideNames = !hideNames;
+            UpdateNameText();
         }
     }
 }

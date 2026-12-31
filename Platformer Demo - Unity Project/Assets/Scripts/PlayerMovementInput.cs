@@ -54,10 +54,10 @@ partial class PlayerMovement
   }
 
   private bool CanJumpCut(){
-    return IsJumping && RB.velocity.y > 0;
+    return IsJumping && RB.linearVelocity.y > 0;
   }
 
   private bool CanWallJumpCut(){
-    return IsWallJumping && RB.velocity.y > 0;
+    return IsWallJumping && RB.linearVelocity.y > 0;
   }
 }
