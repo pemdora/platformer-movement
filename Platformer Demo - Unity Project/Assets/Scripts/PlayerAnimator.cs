@@ -65,7 +65,7 @@ public class PlayerAnimator : MonoBehaviour
       tiltProgress = Mathf.InverseLerp(
         -mov.Data.runMaxSpeed,
         mov.Data.runMaxSpeed,
-        mov.RB.velocity.x
+        mov.RB.linearVelocity.x
       );
 
       mult = (mov.IsFacingRight) ? 1 : -1;
@@ -129,6 +129,6 @@ public class PlayerAnimator : MonoBehaviour
       return;
     }
 
-    anim.SetFloat("Vel Y", mov.RB.velocity.y);
+    anim.SetFloat("Vel Y", mov.RB.linearVelocity.y);
   }
 }
