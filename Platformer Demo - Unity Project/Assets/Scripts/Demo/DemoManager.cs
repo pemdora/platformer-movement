@@ -35,6 +35,10 @@ public class DemoManager : MonoBehaviour
         SetSceneData(SceneData);
         SwitchLevel(0);
         SwitchPlayerType(0);
+
+        // Same frame rate for everyone
+        QualitySettings.vSyncCount = 0;
+        Application.targetFrameRate = 144;
     }
 
     public void SetSceneData(SceneData data)

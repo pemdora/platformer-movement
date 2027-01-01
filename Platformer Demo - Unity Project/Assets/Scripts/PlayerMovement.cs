@@ -124,9 +124,9 @@ partial class PlayerMovement : MonoBehaviour
   }
 
   private void FixedUpdate(){
+    UpdateInput();
     FixedUpdateRun();
     FixedUpdateSlide();
-    UpdateInput();
   }
 
   /////////////////////////////////////////////////////
