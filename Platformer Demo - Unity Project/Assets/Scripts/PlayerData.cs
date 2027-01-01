@@ -6,6 +6,15 @@
 [CreateAssetMenu(menuName = "Player Data")]
 public class PlayerData : ScriptableObject
 {
+  [Header("Visuals")]
+
+  // Color of the player's sprite.
+  public Color color = Color.white;
+
+  [Space(20)]
+
+  /////////////////////////////////////////////////////
+
   [Header("Gravity")]
 
   // Multiplier to the player's gravityScale when falling.

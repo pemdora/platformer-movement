@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5759d6a660e3ac14dbd9a801bf9d7627, type: 3}
   m_Name: Super Meat Boy Style
   m_EditorClassIdentifier: 
-  gravityStrength: -44.444447
-  gravityScale: 1.4814816
+  color: {r: 0.5754717, g: 0.23073158, b: 0.42179236, a: 1}
   fallGravityMult: 2
   maxFallSpeed: 20
+  gravityStrength: -44.444447
+  gravityScale: 1.4814816
   fastFallGravityMult: 2
   maxFastFallSpeed: 20
   runMaxSpeed: 25
@@ -50,4 +51,4 @@ MonoBehaviour:
   dashEndSpeed: {x: 0, y: 0}
   dashEndRunLerp: 0
   dashRefillTime: 0
-  dashInputBufferTime: 0
+  dashInputBufferTime: 0.01

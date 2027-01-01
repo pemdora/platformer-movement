@@ -12,25 +12,24 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5759d6a660e3ac14dbd9a801bf9d7627, type: 3}
   m_Name: Default Style
   m_EditorClassIdentifier: 
-  color: {r: 0.95, g: 0.9, b: 0.42, a: 1}
-  useJuice: 0
-  gravityStrength: -12.44444
-  gravityScale: 0.4148148
+  color: {r: 1, g: 1, b: 1, a: 1}
   fallGravityMult: 1
   maxFallSpeed: 25
+  gravityStrength: -12.444445
+  gravityScale: 0.41481483
   fastFallGravityMult: 2
   maxFastFallSpeed: 30
   runMaxSpeed: 11
   runAcceleration: 0.6
-  runAccelAmount: 2.727273
+  runAccelAmount: 2.7272727
   runDecceleration: 0.5
-  runDeccelAmount: 2.272727
+  runDeccelAmount: 2.2727273
   accelInAir: 0.3
   deccelInAir: 0.3
   doConserveMomentum: 1
   jumpHeight: 3.5
   jumpTimeToApex: 0.75
-  jumpForce: 9.333333
+  jumpForce: 9.333334
   jumpCutGravityMult: 1
   jumpHangGravityMult: 1
   jumpHangTimeThreshold: 0

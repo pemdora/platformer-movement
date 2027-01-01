@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5759d6a660e3ac14dbd9a801bf9d7627, type: 3}
   m_Name: Hollow Knight Style
   m_EditorClassIdentifier: 
-  gravityStrength: -52
-  gravityScale: 1.7333333
+  color: {r: 0.30980393, g: 0.6392157, b: 1, a: 1}
   fallGravityMult: 2
   maxFallSpeed: 18
+  gravityStrength: -52
+  gravityScale: 1.7333333
   fastFallGravityMult: 1
   maxFastFallSpeed: 20
   runMaxSpeed: 9.5
@@ -50,4 +51,4 @@ MonoBehaviour:
   dashEndSpeed: {x: 0, y: 0}
   dashEndRunLerp: 0
   dashRefillTime: 0
-  dashInputBufferTime: 0
+  dashInputBufferTime: 0.01

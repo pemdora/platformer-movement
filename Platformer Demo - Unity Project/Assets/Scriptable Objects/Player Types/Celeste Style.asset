@@ -12,10 +12,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 5759d6a660e3ac14dbd9a801bf9d7627, type: 3}
   m_Name: Celeste Style
   m_EditorClassIdentifier: 
-  gravityStrength: -77.77777
-  gravityScale: 2.5925925
+  color: {r: 1, g: 0.47843137, b: 0.101960786, a: 1}
   fallGravityMult: 1.5
   maxFallSpeed: 25
+  gravityStrength: -77.77777
+  gravityScale: 2.5925925
   fastFallGravityMult: 2
   maxFastFallSpeed: 30
   runMaxSpeed: 11

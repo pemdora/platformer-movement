@@ -52,6 +52,7 @@ public class DemoManager : MonoBehaviour
     public void SwitchPlayerType(int index)
     {
         _player.Data = playerTypes[index];
+        _player.GetComponentInChildren<SpriteRenderer>().color = playerTypes[index].color;
         _currentPlayerTypeIndex = index;
 
         UpdateNameText();
@@ -60,7 +61,7 @@ public class DemoManager : MonoBehaviour
     private void UpdateNameText()
     {
         //Show a letter instead of the name during the blind test.
-        if(hideNames)
+        if (hideNames)
             nameText.text = "Perso " + (char)('A' + _currentPlayerTypeIndex);
         else
             nameText.text = playerCharacterStyle[_currentPlayerTypeIndex];
@@ -77,18 +78,18 @@ public class DemoManager : MonoBehaviour
 
         _currentTilemapIndex = index;
     }
-    
+
 
     private void Update()
     {
-        if(Input.GetKeyDown(KeyCode.Alpha1))
+        if (Input.GetKeyDown(KeyCode.Alpha1))
         {
             //Switch to next level. Uses "?" to indicate that if the expression in the brackets before is true
             //then 0 will be passed throuh else it will increse by 1.
             SwitchLevel((_currentTilemapIndex == levels.Length - 1) ? 0 : _currentTilemapIndex + 1);
         }
 
-        if(Input.GetKeyDown(KeyCode.Alpha2))
+        if (Input.GetKeyDown(KeyCode.Alpha2))
         {
             //Switch to next level. Uses "?" to indicate that if the expression in the brackets before is true
             //then 0 will be passed throuh else it will increse by 1.
@@ -97,7 +98,7 @@ public class DemoManager : MonoBehaviour
 
         //Typing the reveal word shows or hides the names.
         _typedKeys += Input.inputString.ToLower();
-        if(revealWord != "" && _typedKeys.EndsWith(revealWord))
+        if (revealWord != "" && _typedKeys.EndsWith(revealWord))
         {
             _typedKeys = "";
             hideNames = !hideNames;
