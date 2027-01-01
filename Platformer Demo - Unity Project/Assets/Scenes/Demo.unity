@@ -343,7 +343,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 0, y: 0}
-  m_AnchoredPosition: {x: 156, y: 24.304993}
+  m_AnchoredPosition: {x: 156, y: 24.304932}
   m_SizeDelta: {x: 279.574, y: 48.6102}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &334451474
@@ -6084,9 +6084,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   playerTypes:
   - {fileID: 11400000, guid: 7b23fb7890b9b3049a627512d2e95596, type: 2}
-  - {fileID: 11400000, guid: e6de6150ab38ff74b9ee0fa32028adf7, type: 2}
-  - {fileID: 11400000, guid: f4f40d643214f51468b2f79845a6d929, type: 2}
-  - {fileID: 11400000, guid: 00d5f0210bb671246aa78857e25adfce, type: 2}
   levels:
   - {fileID: 1877164981}
   - {fileID: 822965087}

@@ -86,7 +86,7 @@ partial class PlayerMovement
       if(JustLanded)
         AnimHandler.justLanded = true;
 
-      LastOnGroundTime = Data.coyoteTime;
+      LastOnGroundTime = 0.01f;
     }
 
     if(!IsWallJumping){

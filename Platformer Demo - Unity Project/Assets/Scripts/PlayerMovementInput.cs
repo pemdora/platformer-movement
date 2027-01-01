@@ -4,6 +4,8 @@ using UnityEngine;
 partial class PlayerMovement
 {
   void UpdateInput(){
+    _jumpPressed = false;
+
     _moveInput.x = Input.GetAxisRaw("Horizontal");
     _moveInput.y = Input.GetAxisRaw("Vertical");
 
@@ -12,17 +14,20 @@ partial class PlayerMovement
 
     if(Input.GetKeyDown(KeyCode.Space) ||
        Input.GetKeyDown(KeyCode.C) ||
-       Input.GetKeyDown(KeyCode.J))
+       Input.GetKeyDown(KeyCode.J) ||
+       Input.GetKeyDown(KeyCode.JoystickButton0))
       OnJumpInput();
 
     if(Input.GetKeyUp(KeyCode.Space) ||
        Input.GetKeyUp(KeyCode.C) ||
-       Input.GetKeyUp(KeyCode.J))
+       Input.GetKeyUp(KeyCode.J) ||
+       Input.GetKeyUp(KeyCode.JoystickButton0))
       OnJumpUpInput();
 
     if(Input.GetKeyDown(KeyCode.X) ||
        Input.GetKeyDown(KeyCode.LeftShift) ||
-       Input.GetKeyDown(KeyCode.K))
+       Input.GetKeyDown(KeyCode.K) ||
+       Input.GetKeyDown(KeyCode.JoystickButton2))
       OnDashInput();
   }
 
@@ -32,7 +37,7 @@ partial class PlayerMovement
   }
 
   public void OnJumpInput(){
-    LastPressedJumpTime = Data.jumpInputBufferTime;
+    _jumpPressed = true;
   }
 
   public void OnJumpUpInput(){

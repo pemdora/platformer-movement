@@ -29,7 +29,7 @@ partial class PlayerMovement
 
   private bool JumpPressed{
     get{
-      return LastPressedJumpTime > 0;
+      return _jumpPressed;
     }
   }
 
@@ -124,9 +124,7 @@ partial class PlayerMovement
 
 
   private void Jump(){
-    // Ensures we can't call Jump multiple times from one press
-    LastPressedJumpTime = 0;
-    LastOnGroundTime = 0;
+    _jumpPressed = false;
 
     // Increase the force applied if we are falling
     // This means we'll always feel like we jump the same amount 
@@ -141,7 +139,7 @@ partial class PlayerMovement
 
   private void WallJump(int dir){
     // Ensures we can't call Wall Jump multiple times from one press
-    LastPressedJumpTime = 0;
+    _jumpPressed = false;
     LastOnGroundTime = 0;
     LastOnWallRightTime = 0;
     LastOnWallLeftTime = 0;

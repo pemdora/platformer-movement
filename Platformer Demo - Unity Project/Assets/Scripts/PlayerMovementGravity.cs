@@ -47,20 +47,8 @@ partial class PlayerMovement
       if(IsSliding)
         return 0;
 
-      else if(HoldingDown)
-        return DownHoldGravityScale;
+      // TODO: use the right gravity for each part of the jump
 
-      else if(_isJumpCut)
-        return JumpCutGravityScale;
-
-      else if(AtJumpApex)
-        return JumpApexGravityScale;
-
-      else if(IsFalling)
-        return FallingGravityScale;
-
-      // Default gravity if standing on a
-      // platform or moving upwards
       else
         return Data.gravityScale;
     }

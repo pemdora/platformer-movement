@@ -6,13 +6,13 @@ partial class PlayerMovement
 {
   private bool InAir{
     get{
-      return LastOnGroundTime < 0;
+      return !GroundOverlap;
     }
   }
 
   private bool OnGround{
     get{
-      return LastOnGroundTime > 0;
+      return GroundOverlap;
     }
   }
 

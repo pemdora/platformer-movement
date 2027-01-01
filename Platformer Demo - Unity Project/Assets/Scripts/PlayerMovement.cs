@@ -58,6 +58,7 @@ partial class PlayerMovement : MonoBehaviour
 
   #region INPUT PARAMETERS
   private Vector2 _moveInput;
+  private bool _jumpPressed;
 
   public float LastPressedJumpTime { get; private set; }
   public float LastPressedDashTime { get; private set; }
@@ -115,7 +116,6 @@ partial class PlayerMovement : MonoBehaviour
 
   private void Update(){
     UpdateTimers();
-    UpdateInput();
     UpdateCollisions();
     UpdateJumpChecks();
     UpdateDashChecks();
@@ -126,6 +126,7 @@ partial class PlayerMovement : MonoBehaviour
   private void FixedUpdate(){
     FixedUpdateRun();
     FixedUpdateSlide();
+    UpdateInput();
   }
 
   /////////////////////////////////////////////////////
