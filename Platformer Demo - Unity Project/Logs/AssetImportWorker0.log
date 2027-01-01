@@ -257,3 +257,59 @@ Received Import Request.
 Start importing Assets/Scripts/Demo/DemoManager.cs using Guid(c246c70a4fe074343bcc9bcc428c2a80) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e) (ScriptedImporter) -> (artifact id: 'fd33898d877f4df1183b899165281009') in 0.0149971 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
+========================================================================
+Received Import Request.
+  Time since last request: 2357.336516 seconds.
+  path: Assets/Scenes
+  artifactKey: Guid(131a6b21c8605f84396be9f6751fb6e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scenes using Guid(131a6b21c8605f84396be9f6751fb6e3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '093e80f67cd7ce4dfdff179e28c0a933') in 0.0015825 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
+
+========================================================================
+Received Import Request.
+  Time since last request: 4631.228275 seconds.
+  path: Assets/Scriptable Objects/Player Types/Default Style.asset
+  artifactKey: Guid(7b23fb7890b9b3049a627512d2e95596) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scriptable Objects/Player Types/Default Style.asset using Guid(7b23fb7890b9b3049a627512d2e95596) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '86b926ebed9726924bf62b11e61b66dd') in 0.1568318 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000075 seconds.
+  path: Assets/Scriptable Objects/Player Types/Hollow Knight Style.asset
+  artifactKey: Guid(f4f40d643214f51468b2f79845a6d929) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scriptable Objects/Player Types/Hollow Knight Style.asset using Guid(f4f40d643214f51468b2f79845a6d929) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'cf135fce3e34d467a5faa48e9075063d') in 0.0362637 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000023 seconds.
+  path: Assets/Scriptable Objects/Player Types/Super Meat Boy Style.asset
+  artifactKey: Guid(00d5f0210bb671246aa78857e25adfce) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
+Start importing Assets/Scriptable Objects/Player Types/Super Meat Boy Style.asset using Guid(00d5f0210bb671246aa78857e25adfce) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '7454704d0bd8758f73c9af5c51952c32') in 0.0019858 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+
+========================================================================
+Received Import Request.
+  Time since last request: 26.780825 seconds.
+  path: Assets/Prefabs/Jump FX.prefab
+  artifactKey: Guid(ef64e6572022fbb47969c1618d73ef20) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e)
+Start importing Assets/Prefabs/Jump FX.prefab using Guid(ef64e6572022fbb47969c1618d73ef20) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e) (ScriptedImporter) -> (artifact id: 'ad649cbac2432ab24f30509198b956eb') in 0.1625425 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000021 seconds.
+  path: Assets/Prefabs/Land FX.prefab
+  artifactKey: Guid(0618e2f871341254cafc1ffc33fc18df) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e)
+Start importing Assets/Prefabs/Land FX.prefab using Guid(0618e2f871341254cafc1ffc33fc18df) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e) (ScriptedImporter) -> (artifact id: '6e055888a8795f3808ff4e0c6b926a04') in 0.0436615 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
+
+========================================================================
+Received Import Request.
+  Time since last request: 0.000024 seconds.
+  path: Assets/Scenes/Demo.unity
+  artifactKey: Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e)
+Start importing Assets/Scenes/Demo.unity using Guid(2cda990e2423bbf4892e6590ba056729) Importer(2089858483,d624ce77472d68a35037170ec1d2d27e) (ScriptedImporter) -> (artifact id: 'ff412c5de66bb192395c9395292b3bb8') in 0.0110719 seconds
+Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
+

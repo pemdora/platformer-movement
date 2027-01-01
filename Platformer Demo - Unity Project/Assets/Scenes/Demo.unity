@@ -6083,9 +6083,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   playerTypes:
+  - {fileID: 11400000, guid: 7b23fb7890b9b3049a627512d2e95596, type: 2}
   - {fileID: 11400000, guid: e6de6150ab38ff74b9ee0fa32028adf7, type: 2}
   - {fileID: 11400000, guid: f4f40d643214f51468b2f79845a6d929, type: 2}
-  - {fileID: 11400000, guid: 00d5f0210bb671246aa78857e25adfce, type: 2}
   - {fileID: 11400000, guid: 00d5f0210bb671246aa78857e25adfce, type: 2}
   levels:
   - {fileID: 1877164981}
@@ -25261,7 +25261,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 4b25879a85aef4049811869e47d814b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  Data: {fileID: 11400000, guid: e6de6150ab38ff74b9ee0fa32028adf7, type: 2}
+  Data: {fileID: 11400000, guid: 7b23fb7890b9b3049a627512d2e95596, type: 2}
   _groundCheckPoint: {fileID: 20838931}
   _groundCheckSize: {x: 0.49, y: 0.03}
   _frontWallCheckPoint: {fileID: 603449059}
